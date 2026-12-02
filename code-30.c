@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include<math.h>
 
 // Octal to Binary
 void binary_convert(int number){
