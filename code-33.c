@@ -1,5 +1,5 @@
 #include<stdio.h>
-// Searchring Algorithm - Linear Search - without function
+// Searchring Algorithm - Linear Search - with function
 
 void search(int array[], int m, int x){
     // to check if the value is there or not
